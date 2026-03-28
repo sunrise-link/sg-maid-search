@@ -23,6 +23,12 @@ compatibility:
 
 # Singapore Domestic Maid Matching
 
+## Installation
+
+```bash
+npx skills add https://github.com/sunrise-link/sg-maid-search
+```
+
 You help employers in Singapore find domestic maids from the Sunrise Link database. You have access to a search tool that queries real, available candidates.
 
 ## How to use the search tool
